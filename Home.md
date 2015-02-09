@@ -11,16 +11,16 @@ Use cases:
  `./index.js invert test.bmp`   // output file name: test-invert.bmp file
 
 * Grayscale a image with default scale factor:
-* * * `./index.js grayscale test.bmp`   // output file name test-grayscale.bmp
+ `./index.js grayscale test.bmp`   // output file name test-grayscale.bmp
 
 * Grayscale a image with a specified scale factor:
-* * * `./index.js grayscale:100 test.bmp`    // output file name test-grayscale-100.bmp
+ `./index.js grayscale:100 test.bmp`    // output file name test-grayscale-100.bmp
 
 * Scale a image with a specified scale factor:
-* * * `./index.js blue:scale:200 test.bmp`    // output file name test-blue-scale-200.bmp
+ `./index.js blue:scale:200 test.bmp`    // output file name test-blue-scale-200.bmp
 
 * Scale a image with a specified scale factor:
-* * * `./index.js green:scale:500 test.bmp`    // output file name test-green-scale-500.bmp
+ `./index.js green:scale:500 test.bmp`    // output file name test-green-scale-500.bmp
 
 ## Project design:
 This project has been done through absulutely Test-driven Development (TDD). Tools and framworks used for this project includes NodeJs, npm, chai, mocha, jshint, jscs and javascript modularity.
