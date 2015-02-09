@@ -45,10 +45,10 @@ The second module acts as an interface between user and the first module. It con
 
 ## Development procedure:
 Exactly follow the TDD principle. Write test first and implement the function to pass the test. 
-* Step 1: Setup the overall file structure. 
+### Step 1: Setup the overall file structure. 
 *    a. Run npm init to generate package.json 
 *    b. Create several folders: lib (javascript code), test (javascript test code), and pictures (pictures for test)
 *    c. Setup the files .gitignore, .jscsrc .jshintrc and Gruntfile.js, which can extremely simplify your development cycle. Run grunt watch before you write code to check your code and run test cases when you modify the code or change the configuration. 
 
-* Step 2: Write test cases for and implement those functionalities to pass those test
-* Step 3: Write command line tool index.js 
+### Step 2: Write test cases for and implement those functionalities to pass those test
+### Step 3: Write command line tool index.js 
